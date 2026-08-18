@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "church-89e30",
+          "appId": "1:200663080854:android:b3b92fcb0fa43f67d807b7",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "church-89e30",
+          "configurations": {
+            "android": "1:200663080854:android:b3b92fcb0fa43f67d807b7",
+            "ios": "1:200663080854:ios:c5b1f0ab6ae60bb0d807b7",
+            "macos": "1:200663080854:ios:c5b1f0ab6ae60bb0d807b7",
+            "web": "1:200663080854:web:cc1f3813d5a0aad7d807b7",
+            "windows": "1:200663080854:web:f2c4760fa14f6061d807b7"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

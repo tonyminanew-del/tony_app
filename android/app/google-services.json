@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "200663080854",
+    "project_id": "church-89e30",
+    "storage_bucket": "church-89e30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200663080854:android:b3b92fcb0fa43f67d807b7",
+        "android_client_info": {
+          "package_name": "com.example.tony_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "200663080854-kc9j1eld4qfupg6dnf55bn2artlvginp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tony_app",
+            "certificate_hash": "b18ef15c5846b7a5799026f714f673d70e74149f"
+          }
+        },
+        {
+          "client_id": "200663080854-5td99mt0hgdfh5fggtp82mp8ba3rv150.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn_nnpw19VfsctOOWGuDkNF_t3oH3RHw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "200663080854-5td99mt0hgdfh5fggtp82mp8ba3rv150.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "200663080854-k573b7a796fvms9np28llr0l28h3v07g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tonyApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
